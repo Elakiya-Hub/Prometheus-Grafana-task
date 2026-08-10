@@ -13,6 +13,11 @@ SSH	                  22
 Custom TCP	          3000	
 Custom TCP	          9090	
 Custom TCP	          9100	
+**Step 2**— Install Docker and Docker-compose
+**Step 3**- Then create the prometheus.yml and docker-compose.yml files
+**Step 4**- Now create the containers by running the command docker-compose up
+**Step 5**- we can check the container status by docker ps -a
+**Step 6**- Now we can ope the prometheus and grafana dashboad by using the ip addresses
+**Step 7**-Finally stop the running containers and delete the containers by docker copmose down.
 
-**Step 2 **— Install Docker and Docker-compose
 
